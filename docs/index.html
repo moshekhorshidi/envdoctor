@@ -71,15 +71,16 @@ button{font:600 16px Inter,sans-serif;min-height:44px;padding:0 18px;border-radi
 .tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px}
 .tile pre{font-size:13px;padding:8px 10px}
 .tile p{color:var(--soft);font-size:15px}
-.safe{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:20px}
-.safe div{display:flex;gap:12px;align-items:flex-start}
+.safe{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px}
+.safe > div{display:flex;gap:12px;align-items:flex-start}
+.safe > div > div{display:block;min-width:0}
 .safe svg{flex:none;color:var(--hot)}
 .safe p{font-size:15px;color:var(--soft)}
 .uses{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
 .use{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px}
 .use p{color:var(--soft);font-size:15px}
 .cmd{display:flex;gap:8px;align-items:stretch}
-.cmd pre{flex:1;font-size:13px}
+.cmd pre{flex:1;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere;overflow:visible}
 .cp{min-height:auto;padding:0 12px;font-size:14px}
 .fb{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:32px;align-items:center}
 .fb h2{color:#fff}
